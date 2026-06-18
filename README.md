@@ -1,0 +1,1 @@
+# Rust-Search-Ranker\n\n## Overview\nEnterprise-grade search ranker implementation in Rust.\n\n## Quick Start (1-Click Build)\n\n```bash\ngit clone https://github.com/skylerblue4444/Rust-Search-Ranker.git\ncd Rust-Search-Ranker\n# Build instructions depend on the language\n```\n

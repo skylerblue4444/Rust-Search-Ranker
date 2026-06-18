@@ -1,0 +1,1 @@
+fn main() {\n    println!("Starting Rust-Search-Ranker service...");\n}\n
